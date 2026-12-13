@@ -27,4 +27,4 @@ I'm a Software Development student and Full-Stack builder passionate about turni
 ---
 
 ### 📫 Let's connect!
-- 💼 LinkedIn: [Carlos Javier Orozco](https://linkedin.com/in/carlosjorozco) *(reemplaza con tu enlace)*
+- 💼 LinkedIn: [Carlos Javier Orozco](https://linkedin.com/in/carlosjorozco)
